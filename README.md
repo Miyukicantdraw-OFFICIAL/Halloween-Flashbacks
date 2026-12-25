@@ -13,6 +13,8 @@ This is a short text based game, based of the book "How to Survive Your Murder" 
 
 - PyAngelo
 
+-Streamlit
+
 ## Game Features
 - Multiple mini endings, achieved through death, and one proper ending
 
