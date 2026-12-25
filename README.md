@@ -6,6 +6,8 @@ This is a short text based game, based of the book "How to Survive Your Murder" 
 ## Play the Game
 [Play on PyAngelo](https://pyangelo.com/sketch/7a1fc91e9610d583e0b49d7debb11000)
 
+[Play on Streamlit](https://halloween-flashbacks-textbased-game.streamlit.app/)
+
 ## Technologies Used
 - Python
 
